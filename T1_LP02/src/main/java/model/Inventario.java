@@ -29,5 +29,53 @@ public class Inventario {
     private int estado;
 
     // getters y setters
+    public int getEstado() {
+        return estado;
+    }
+
+    public void setEstado(int estado) {
+        this.estado = estado;
+    }
+
+	public Integer getNroInventario() {
+		return nroInventario;
+	}
+
+	public void setNroInventario(Integer nroInventario) {
+		this.nroInventario = nroInventario;
+	}
+
+	public LocalDateTime getFecha() {
+		return fecha;
+	}
+
+	public void setFecha(LocalDateTime fecha) {
+		this.fecha = fecha;
+	}
+
+	public Producto getProducto() {
+		return producto;
+	}
+
+	public void setProducto(Producto producto) {
+		this.producto = producto;
+	}
+
+	public Double getCostoIngreso() {
+		return costoIngreso;
+	}
+
+	public void setCostoIngreso(Double costoIngreso) {
+		this.costoIngreso = costoIngreso;
+	}
+
+	public String getMotivoIngreso() {
+		return motivoIngreso;
+	}
+
+	public void setMotivoIngreso(String motivoIngreso) {
+		this.motivoIngreso = motivoIngreso;
+	}
+
 }
 
